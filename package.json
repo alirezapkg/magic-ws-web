@@ -1,0 +1,48 @@
+{
+  "name": "magic-ws",
+  "version": "1.0.0",
+  "description": "Lightweight binary WebSocket client for real-time games (browser).",
+  "license": "MIT",
+  "author": "ali reza",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alirezapkg/magic-ws-web.git"
+  },
+  "homepage": "https://github.com/alirezapkg/magic-ws-web",
+  "keywords": [
+    "websocket",
+    "game",
+    "binary",
+    "realtime",
+    "networking",
+    "magic-ws"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

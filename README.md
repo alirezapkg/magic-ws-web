@@ -17,20 +17,20 @@ clients.
 
 ## Requirements
 
-- **TypeScript** (strict mode), published as the npm package `magic-ws`.
+- **TypeScript** (strict mode), published as the npm package `magic-ws-web`.
 - No runtime dependencies — the browser provides a native `WebSocket`.
 - Modern browsers (Chrome / Firefox / Safari / Edge).
 
 ## Install
 
 ```bash
-npm install magic-ws
+npm install magic-ws-web
 ```
 
 ## Quick start
 
 ```ts
-import { MagicClient, ClientEvents } from "magic-ws";
+import { MagicClient, ClientEvents } from "magic-ws-web";
 
 const client = new MagicClient();
 const events = new ClientEvents(client);
@@ -113,7 +113,7 @@ successful reconnect. The delay before attempt *n* is
 ### Raw ids
 
 ```ts
-import { hash, readHeader, writeHeader } from "magic-ws";
+import { hash, readHeader, writeHeader } from "magic-ws-web";
 
 const id = hash("player_move");        // 0x4c7fd63c
 const got = readHeader(buffer, 0);
@@ -123,7 +123,7 @@ writeHeader(buffer, id, 0);
 ### Custom driver
 
 Pass any `WebSocketDriver` to `new MagicClient(driver)` to plug in a custom
-transport (the interface lives in `magic-ws` as `WebSocketDriver`).
+transport (the interface is exported from `magic-ws-web` as `WebSocketDriver`).
 
 ## Protocol
 

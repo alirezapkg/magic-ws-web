@@ -1,12 +1,12 @@
 {
-  "name": "magic-ws",
+  "name": "magic-ws-web",
   "version": "1.0.0",
   "description": "Lightweight binary WebSocket client for real-time games (browser).",
   "license": "MIT",
   "author": "ali reza",
   "repository": {
     "type": "git",
-    "url": "https://github.com/alirezapkg/magic-ws-web.git"
+    "url": "git+https://github.com/alirezapkg/magic-ws-web.git"
   },
   "homepage": "https://github.com/alirezapkg/magic-ws-web",
   "keywords": [
